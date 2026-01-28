@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#667eea">
+    <title>Vedic Zodiac Significations App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container -->
+    <div class="container">
+        <!-- Header section with language toggle -->
+        <header>
+            <div class="header-top">
+                <h1 id="main-title">🌟 Vedic Zodiac Significations</h1>
+                <!-- Language toggle button -->
+                <button id="lang-toggle" class="lang-toggle" aria-label="Switch Language">
+                    <span id="lang-text">தமிழ்</span>
+                </button>
+            </div>
+            <p class="subtitle" id="subtitle">Explore the 12 Rashis and their meanings</p>
+        </header>
+
+        <!-- Dropdown selector for zodiac signs -->
+        <div class="selector-container">
+            <label for="rashi-select" id="select-label">Select a Rashi:</label>
+            <select id="rashi-select">
+                <option value="">-- Choose a sign --</option>
+                <option value="mesha">Mesha (Aries) | மேஷம்</option>
+                <option value="vrishabha">Vrishabha (Taurus) | ரிஷபம்</option>
+                <option value="mithuna">Mithuna (Gemini) | மிதுனம்</option>
+                <option value="karka">Karka (Cancer) | கடகம்</option>
+                <option value="simha">Simha (Leo) | சிம்மம்</option>
+                <option value="kanya">Kanya (Virgo) | கன்னி</option>
+                <option value="tula">Tula (Libra) | துலாம்</option>
+                <option value="vrishchika">Vrishchika (Scorpio) | விருச்சிகம்</option>
+                <option value="dhanu">Dhanu (Sagittarius) | தனுசு</option>
+                <option value="makara">Makara (Capricorn) | மகரம்</option>
+                <option value="kumbha">Kumbha (Aquarius) | கும்பம்</option>
+                <option value="meena">Meena (Pisces) | மீனம்</option>
+            </select>
+        </div>
+
+        <!-- Display area for selected rashi details -->
+        <div id="rashi-details" class="rashi-details hidden">
+            <div class="symbol" id="symbol"></div>
+            <h2 id="rashi-name"></h2>
+            
+            <!-- Basic info grid -->
+            <div class="info-grid">
+                <div class="info-item">
+                    <span class="label" data-en="Element" data-ta="தத்துவம்">Element</span>
+                    <span id="element" class="value"></span>
+                </div>
+                <div class="info-item">
+                    <span class="label" data-en="Body Part" data-ta="உடல் பாகம்">Body Part</span>
+                    <span id="body-part" class="value"></span>
+                </div>
+            </div>
+
+            <!-- Categorized significations -->
+            <div class="categories">
+                <!-- Personality Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="🧠 Personality Traits" data-ta="🧠 குணாதிசயங்கள்">🧠 Personality Traits</h3>
+                    <p id="personality" class="category-content"></p>
+                </div>
+
+                <!-- Career/Profession Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="💼 Career & Profession" data-ta="💼 தொழில் மற்றும் வேலை">💼 Career & Profession</h3>
+                    <p id="career" class="category-content"></p>
+                </div>
+
+                <!-- Relationships Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="❤️ Relationships" data-ta="❤️ உறவுகள்">❤️ Relationships</h3>
+                    <p id="relationships" class="category-content"></p>
+                </div>
+
+                <!-- Health Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="🏥 Health & Wellbeing" data-ta="🏥 உடல்நலம்">🏥 Health & Wellbeing</h3>
+                    <p id="health" class="category-content"></p>
+                </div>
+
+                <!-- Strengths Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="⭐ Strengths" data-ta="⭐ பலம்">⭐ Strengths</h3>
+                    <p id="strengths" class="category-content"></p>
+                </div>
+
+                <!-- Challenges Category -->
+                <div class="category-card">
+                    <h3 class="category-title" data-en="⚠️ Challenges" data-ta="⚠️ சவால்கள்">⚠️ Challenges</h3>
+                    <p id="challenges" class="category-content"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
